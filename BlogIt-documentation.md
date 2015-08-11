@@ -1,8 +1,6 @@
 ## About BlogIt
 With BlogIt for MODX Revolution you can create a blog in MODX Revolution using Collections, Tagger and GetResources.
 
-We spend a lot of time creating and maintaining this MODX Extra, please visit [MPThemes.com](http://mpthemes.com) to find our premium MODX Revolution themes and support us.
-
 ## What does BlogIt do
 When you install BlogIt, you will get a fully functional MODX blog based on Collections, getResources and Tagger.
 
@@ -46,6 +44,10 @@ Not yet, but support for Archivist will be added in version 1.1.0.
 **Can I import old articles from the Articles extra?**
 
 Not at this time, plan to add this in version 2.0.0.
+
+## Support us
+
+We spend a lot of time creating and maintaining this MODX Extra, please visit [MPThemes.com](http://mpthemes.com) to find our premium MODX Revolution themes and support us. Or donate any amount when downloading BlogIt from [blogit.mpthemes.com](http://blogit.mpthemes.com).
 
 ## Links
 The official site for blog it is: [blogit.mpthemes.com](http://blogit.mpthemes.com)
