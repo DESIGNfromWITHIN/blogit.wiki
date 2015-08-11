@@ -20,6 +20,8 @@ When you install BlogIt, you will get a fully functional MODX blog based on Coll
 8. Choose your options and click on 'Install Package'
 9. BlogIt will be installed
 
+Watch the [BlogIt installation video on YouTube](https://www.youtube.com/watch?v=PG566NWbxew)
+
 ## FAQ
 **Can I update BlogIt?**
 
